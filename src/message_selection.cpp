@@ -6,7 +6,7 @@ std::vector<int> select_max_messages(
     const std::vector<Message>& messages,
     int byte_budget
 ) {
-    // TODO: Implementera greedy-urvalet
+    // Implementera greedy-urvalet
     // std::sort får användas, men indatavektorn får inte ändras
     std::vector<Message> sorted_messages = messages;
     std::sort(sorted_messages.begin(), sorted_messages.end(),
