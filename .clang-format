@@ -6,8 +6,8 @@ TabWidth: 4
 UseTab: Never
 ColumnLimit: 100
 ContinuationIndentWidth: 4
-AccessModifierOffset: 0
-IndentAccessModifiers: true
+AccessModifierOffset: -4
+IndentAccessModifiers: false
 
 # Brackets and braces
 AlignAfterOpenBracket: BlockIndent

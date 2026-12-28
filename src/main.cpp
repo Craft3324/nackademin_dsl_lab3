@@ -1,7 +1,7 @@
-#include "message_selection.hpp"
-
 #include <iostream>
 #include <vector>
+
+#include "message_selection.hpp"
 
 int main() {
     const std::vector<Message> messages{{1, 6}, {2, 4}, {3, 3}, {4, 2}};

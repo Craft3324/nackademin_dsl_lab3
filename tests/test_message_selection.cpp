@@ -1,8 +1,8 @@
-#include "message_selection.hpp"
-
 #include <iostream>
 #include <string>
 #include <vector>
+
+#include "message_selection.hpp"
 
 namespace {
 
@@ -30,11 +30,14 @@ bool same_messages(const std::vector<Message>& left, const std::vector<Message>&
     return true;
 }
 
-}
+} // namespace
 
 int main() {
     expect(select_max_messages({}, 0).empty(), "Tom lista och budget 0 ger tomt resultat");
-    expect(select_max_messages({{1, 4}}, 4) == std::vector<int>{1}, "Ett meddelande som ryms väljs");
+    expect(
+        select_max_messages({{1, 4}}, 4) == std::vector<int>{1},
+        "Ett meddelande som ryms väljs"
+    );
     expect(select_max_messages({{1, 5}}, 4).empty(), "Ett meddelande som inte ryms väljs inte");
 
     const std::vector<Message> example{{1, 6}, {2, 4}, {3, 3}, {4, 2}};

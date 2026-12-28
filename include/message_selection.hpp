@@ -8,9 +8,6 @@ struct Message {
     int bytes;
 };
 
-std::vector<int> select_max_messages(
-    const std::vector<Message>& messages,
-    int byte_budget
-);
+std::vector<int> select_max_messages(const std::vector<Message>& messages, int byte_budget);
 
 #endif
